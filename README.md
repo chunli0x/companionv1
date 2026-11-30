@@ -33,7 +33,8 @@ validated before they are stored.
 
 ## Hardware
 
-- Raspberry Pi 5 (8 GB)
+- Jetson Orin Nano (v2)
+- Raspberry Pi 5, 8 GB (v1)
 - USB microphone
 - USB speaker
 - Fully offline — no Wi-Fi, no cloud, no subscription
@@ -45,11 +46,11 @@ and can be cleared at any time.
 
 ## Roadmap
 
-v1 runs on a Raspberry Pi 5. v2 is the same companion on a Jetson Orin Nano:
-more onboard compute for a larger model, vision, and movement.
+v2 runs on a Jetson Orin Nano: more onboard compute for a larger model, vision,
+and movement. v1 runs on a Raspberry Pi 5.
 
-- **v2 hardware:** Jetson Orin Nano. The four-stage loop (listen, generate,
-  check, speak) moves over with headroom to spare.
+- **Jetson Orin Nano:** the four-stage loop (listen, generate, check, speak)
+  moves over with headroom to spare.
 - **Vision:** an onboard camera, so it sees what it is looking at.
 - **Movement:** four legs, walking fully on-device.
 - **Safety hardening:** I am strengthening the safety layer. The rule set
