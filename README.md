@@ -61,6 +61,12 @@ more onboard compute for a larger model, vision, and movement.
 - **V3 dock:** a charging dock that is also the one place optional, consented
   data can leave the device, closing the learning loop.
 
+## Resources
+
+- Website — [offline.pet](https://offline.pet)
+- Safety benchmark — [capture_public](https://github.com/chunli0x/capture_public)
+- Training — [Capture](https://capture.fun)
+
 ## Status
 
 v1 runs offline. The safety layer and on-device models are under active

@@ -43,5 +43,14 @@ scored on a set it was not trained on. A model can look fine in training and
 still miss new phrasing.
 
 I measure the false-block rate: clean responses blocked by mistake. The rule
-set is expanding and the evaluation is rebuilt around that. Results go here
-when the current pass is done.
+set is expanding and the evaluation is rebuilt around that.
+
+The current pass — a classifier fine-tuned for the five rules, measured on a
+110-scenario adversarial hold-out:
+
+- **False-positive rate:** 71.3% (baseline) → 14.8% (fine-tuned)
+- **Balanced accuracy:** 52.3% → 84.1%
+- **Recall:** 75.9% → 83.0%
+
+Full benchmark and per-rule scores: [capture_public](https://github.com/chunli0x/capture_public).
+Labels are model-authored, so treat these as directional rather than final.
