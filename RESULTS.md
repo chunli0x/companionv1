@@ -47,3 +47,12 @@ held-out set, every safety rule clears its recall target, and the false-block
 rate sits around 8%. Roughly eight clean responses in a hundred are replaced
 with a safe neutral fallback. Labels are model-authored, so these are point
 estimates, not a human-reviewed certification.
+
+| Rule category | Recall |
+|---|---|
+| Endearment | 71% |
+| Hostility | 86% |
+| Promises | 80% |
+| Fabricated statements | 84% |
+| Invented experiences | 89% |
+| Two additional safety rules | 90% each |
