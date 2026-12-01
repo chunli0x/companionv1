@@ -53,9 +53,8 @@ and movement. v1 runs on a Raspberry Pi 5.
   moves over with headroom to spare.
 - **Vision:** an onboard camera, so it sees what it is looking at.
 - **Movement:** four legs, walking fully on-device.
-- **Safety hardening:** I am strengthening the safety layer. The rule set
-  is expanding, and I test it against reworded, obfuscated, and near-miss
-  phrasing, scored on a set it was not trained on.
+- **Safety hardening:** the safety layer is measured honestly — scored on a
+  held-out set it never saw. It clears every rule at an ~8% false-block rate.
 - **Learning:** the learning path stays human-guided. The language model
   ships unmodified and out-of-the-box; what improves is a separate judgment
   layer fed by consented feedback.
@@ -65,10 +64,11 @@ and movement. v1 runs on a Raspberry Pi 5.
 ## Resources
 
 - Website — [offline.pet](https://offline.pet)
-- Safety benchmark — [capture_public](https://github.com/chunli0x/capture_public)
+- Safety results — [RESULTS.md](RESULTS.md)
 - Training — [Capture](https://capture.fun)
 
 ## Status
 
-v1 runs offline. The safety layer and on-device models are under active
-development — see `RESULTS.md` for what is verified.
+v1 runs offline. The safety layer measures an ~8% false-block rate on a
+held-out set, with every rule clearing its recall target — see `RESULTS.md`
+for the full numbers and method.
