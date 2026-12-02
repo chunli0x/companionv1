@@ -65,6 +65,7 @@ and movement. v1 runs on a Raspberry Pi 5.
 
 - Website — [offline.pet](https://offline.pet)
 - Safety results — [RESULTS.md](RESULTS.md)
+- Walking (simulation) — [SIM-RESULTS.md](SIM-RESULTS.md)
 - Training — [Capture](https://capture.fun)
 
 ## Status
